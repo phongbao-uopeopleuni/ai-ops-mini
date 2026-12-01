@@ -1,0 +1,6 @@
+{
+  "name": "AI Ops Mini",
+  "description": "Bảng điều khiển điều phối Bot chính (Boss) phân việc cho đội bot phụ, quản lý API key đa nhà cung cấp, phân quyền và kiểm soát ngân sách realtime.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
